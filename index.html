@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ahmed — Personal Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo">AH<span class="accent">.</span></div>
+      <nav class="main-nav">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="skills.html" class="nav-link">Skills</a>
+        <a href="projects.html" class="nav-link">Projects</a>
+      </nav>
+      <div class="header-actions">
+        <button id="theme-toggle" class="btn small">Toggle Theme</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container home-grid">
+    <section class="profile card">
+      <div class="profile-top">
+        <img src="picture/image-1.jpg" alt="Profile" class="profile-pic" onerror="this.src='https://via.placeholder.com/160'" />
+        <div>
+          <h1>Ahmed</h1>
+          <p class="muted">BSCS Student • Web Developer • Aspiring IoT Creator</p>
+        </div>
+      </div>
+
+      <p class="lead">Welcome to my interactive personal dashboard. Use the navigation above to explore my skills and projects.</p>
+
+      <div class="quick-stats">
+        <div>
+          <strong>Final Year Project</strong>
+          <p class="muted">Intelligent Traffic Signal System for Emergency Vehicles</p>
+        </div>
+        <div>
+          <strong>Experience</strong>
+          <p class="muted">Freelance & College Projects</p>
+        </div>
+      </div>
+
+      <div class="home-actions">
+        <a href="skills.html" class="btn">See Skills</a>
+        <a href="projects.html" class="btn ghost">View Projects</a>
+      </div>
+
+      <hr />
+
+      <h3>Contact Me</h3>
+      <form id="contact-form" class="contact-form" novalidate>
+        <div class="form-row">
+          <input id="name" name="name" type="text" placeholder="Your name" required />
+          <input id="email" name="email" type="email" placeholder="Your email" required />
+        </div>
+        <textarea id="message" name="message" rows="4" placeholder="Message (min 10 characters)" required></textarea>
+        <div class="form-row space-between">
+          <button type="submit" class="btn">Send</button>
+          <div class="clock" id="mini-clock">00:00:00</div>
+        </div>
+      </form>
+
+    </section>
+
+    <aside class="card session-card">
+      <h4>Session Tracker</h4>
+      <p class="muted">Time spent this visit:</p>
+      <div id="session-timer" class="big-time">00:00:00</div>
+
+      <h4>Last Visit</h4>
+      <p id="last-visit" class="muted">No previous record</p>
+
+      <h4>Theme</h4>
+      <p class="muted">Light / Dark switch is available on this page only.</p>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© Ahmed — Interactive Dashboard • Prepared for Assignment</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

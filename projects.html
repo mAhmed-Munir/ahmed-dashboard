@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Projects — Ahmed</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo">AH<span class="accent">.</span></div>
+      <nav class="main-nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="skills.html" class="nav-link">Skills</a>
+        <a href="projects.html" class="nav-link active">Projects</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Projects</h2>
+      <p class="muted">Here are two projects. Final year project is first as required.</p>
+
+      <div class="filter-row">
+        <label for="filter-select">Filter by technology:</label>
+        <select id="filter-select">
+          <option value="all">All</option>
+          <option value="javascript">JavaScript</option>
+          <option value="arduino">Arduino</option>
+          <option value="python">Python</option>
+        </select>
+      </div>
+
+      <div id="projects-grid" class="projects-grid">
+
+        <!-- Final year project - must be first -->
+        <article class="project-card" data-tech="arduino javascript">
+          <h3>Intelligent Traffic Signal System for Emergency Vehicles</h3>
+          <p><strong>Short description:</strong> Prioritizes emergency vehicles at intersections using camera-based detection and agentic AI to adjust signal timing.</p>
+          <p><strong>Technologies used:</strong> Arduino, Raspberry Pi, OpenCV, TensorFlow Lite, JavaScript (dashboard)</p>
+          <p><strong>Problem Statement:</strong> Emergency vehicles are delayed by fixed-time signals during peak hours; this project reduces response time by dynamically prioritizing them.</p>
+          <p><strong>Unique Proposition:</strong> Integrates on-device AI to detect emergency vehicles and a dashboard for remote monitoring.</p>
+          <p><strong>Competitor Info:</strong> Existing smart signal systems mostly use pre-programmed PSOs or sensor-based triggers; they rarely use edge AI for emergency prioritization.</p>
+          <p><strong>Demo / Repo:</strong> <a href="#" target="_blank" rel="noopener">GitHub / Demo</a></p>
+        </article>
+
+        <!-- Second project -->
+        <article class="project-card" data-tech="python javascript">
+          <h3>Patient-Doctor Appointment App</h3>
+          <p><strong>Short description:</strong> Web app for scheduling appointments, storing patient records, and messaging between patients and doctors.</p>
+          <p><strong>Technologies used:</strong> Python (Flask), JavaScript, SQLite</p>
+          <p><strong>Problem Statement:</strong> Small clinics lack an easy, low-cost system for appointment management.</p>
+          <p><strong>Unique Proposition:</strong> Lightweight and offline-capable with simple UI for low-resource clinics.</p>
+          <p><strong>Competitor Info:</strong> Commercial EMR systems are expensive and overly complex for small clinics.</p>
+          <p><strong>Demo / Repo:</strong> <a href="#" target="_blank" rel="noopener">GitHub / Demo</a></p>
+        </article>
+
+      </div>
+
+    </section>
+  </main>
+
+  <footer class="site-footer small">
+    <div class="container">
+      <p>© Ahmed — Projects</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
